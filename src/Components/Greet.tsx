@@ -1,12 +1,15 @@
 // use type when building applications and interfaces when building libraries
 type GreetProps = {
     name: string;
+    messageCount: number;
+    isLoggedin: boolean;
 };
 
-export const Greet = ({ name }: GreetProps ) => {
+export const Greet = ({ name, messageCount, isLoggedin }: GreetProps ) => {
     return (
         <div>
-            <h2>Welcome {name}! You have 10 unread messages</h2>
+            {isLoggedin ? "Online" : "Offline"}
+            <h2>Welcome {name}! You have {messageCount} unread messages</h2>
         </div>
     )
 }
