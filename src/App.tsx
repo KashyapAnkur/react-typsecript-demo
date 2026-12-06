@@ -1,8 +1,8 @@
-import React from 'react';
 import './App.css';
 import { Greet } from './Components/Greet';
 import { Person } from './Components/Person';
 import { PersonList } from './Components/PersonList';
+import { Status } from './Components/Status';
 
 function App() {
   const personName = {
@@ -38,6 +38,11 @@ function App() {
 
       <h6>{'<--'} Person List Component {'-->'}</h6>
       <PersonList names={personList} />
+
+      <h6>{'<--'} Status Component {'-->'}</h6>
+      <Status status="success" />
+      <Status status="error" />
+      <Status status="loading" />
     </div>
   );
 }
