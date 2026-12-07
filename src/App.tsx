@@ -1,5 +1,7 @@
 import './App.css';
 import { Greet } from './Components/Greet';
+import { Heading } from './Components/Heading';
+import { Oscar } from './Components/Oscar';
 import { Person } from './Components/Person';
 import { PersonList } from './Components/PersonList';
 import { Status } from './Components/Status';
@@ -43,6 +45,16 @@ function App() {
       <Status status="success" />
       <Status status="error" />
       <Status status="loading" />
+
+      <h6>{'<--'} Heading Component {'-->'}</h6>
+      <Heading>Placeholder</Heading>
+
+      <h6>{'<--'} Oscar Component {'-->'}</h6>
+      <Oscar>
+        <Heading>Heading</Heading>
+      </Oscar>
+
+      <Greet name="Ankur" isLoggedin={true} />
     </div>
   );
 }
