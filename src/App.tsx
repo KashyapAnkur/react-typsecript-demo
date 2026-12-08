@@ -1,4 +1,5 @@
 import './App.css';
+import { Button } from './Components/Button';
 import { Greet } from './Components/Greet';
 import { Heading } from './Components/Heading';
 import { Oscar } from './Components/Oscar';
@@ -26,6 +27,10 @@ function App() {
       last: "Kashyap"
     }
   ];
+
+  const handleClick = (event: React.MouseEvent<HTMLButtonElement>, id: number) => {
+    console.log("Button is clicked", event, id);
+  }
 
   return (
     <div className="App">
@@ -55,6 +60,9 @@ function App() {
       </Oscar>
 
       <Greet name="Ankur" isLoggedin={true} />
+
+      <h6>{'<--'} Button Component {'-->'}</h6>
+      <Button handleClick={handleClick} />
     </div>
   );
 }
