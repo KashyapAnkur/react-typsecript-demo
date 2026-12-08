@@ -2,6 +2,7 @@ import './App.css';
 import { Button } from './Components/Button';
 import { Greet } from './Components/Greet';
 import { Heading } from './Components/Heading';
+import { Input } from './Components/Input';
 import { Oscar } from './Components/Oscar';
 import { Person } from './Components/Person';
 import { PersonList } from './Components/PersonList';
@@ -30,7 +31,11 @@ function App() {
 
   const handleClick = (event: React.MouseEvent<HTMLButtonElement>, id: number) => {
     console.log("Button is clicked", event, id);
-  }
+  };
+
+  const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+    console.log(event.target.value);
+  };
 
   return (
     <div className="App">
@@ -63,6 +68,9 @@ function App() {
 
       <h6>{'<--'} Button Component {'-->'}</h6>
       <Button handleClick={handleClick} />
+
+      <h6>{'<--'} Input Component {'-->'}</h6>
+      <Input value={''} handleChange={handleChange}/>
     </div>
   );
 }
