@@ -1,9 +1,4 @@
-type PersonListProps = {
-    names: {
-        first: string;
-        last: string;
-    }[]
-};
+import { PersonListProps } from "./PersonProps/PersonListProps";
 
 export const PersonList = ({ names }: PersonListProps) => {
     return (

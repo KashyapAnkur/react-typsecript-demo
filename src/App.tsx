@@ -11,8 +11,8 @@ import { Status } from './Components/Status';
 
 function App() {
   const personName = {
-    fName: "Bruce",
-    lName: "Wayne"
+    first: "Bruce",
+    last: "Wayne"
   };
 
   const personList = [
