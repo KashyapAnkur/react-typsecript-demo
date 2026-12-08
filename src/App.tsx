@@ -1,5 +1,6 @@
 import './App.css';
 import { Button } from './Components/Button';
+import { Container } from './Components/Container';
 import { Greet } from './Components/Greet';
 import { Heading } from './Components/Heading';
 import { Input } from './Components/Input';
@@ -39,7 +40,7 @@ function App() {
 
   return (
     <div className="App">
-      <Greet
+      {/* <Greet
         name="Ankur Kashyap"
         messageCount={10}
         isLoggedin={true}
@@ -70,7 +71,10 @@ function App() {
       <Button handleClick={handleClick} />
 
       <h6>{'<--'} Input Component {'-->'}</h6>
-      <Input value={''} handleChange={handleChange}/>
+      <Input value={''} handleChange={handleChange}/> */}
+
+      <h6>{'<--'} Container Component {'-->'}</h6>
+      <Container styles={{ border: '1px solid black', padding: '1rem'}} />
     </div>
   );
 }
