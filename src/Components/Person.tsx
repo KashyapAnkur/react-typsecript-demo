@@ -1,14 +1,9 @@
-type PersonProps = {
-    name: {
-        fName: string;
-        lName: string;
-    }
-};
+import { PersonProps } from './PersonProps/PersonProps';
 
 export const Person = ({ name }: PersonProps) => {
     return (
         <>
-            {name.fName} {name.lName}
+            {name.first} {name.last}
         </>
     )
 };
