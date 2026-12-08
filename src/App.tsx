@@ -7,6 +7,7 @@ import { Input } from './Components/Input';
 import { Oscar } from './Components/Oscar';
 import { Person } from './Components/Person';
 import { PersonList } from './Components/PersonList';
+import { LoggedIn } from './Components/state/LoggedIn';
 import { Status } from './Components/Status';
 
 function App() {
@@ -73,8 +74,11 @@ function App() {
       <h6>{'<--'} Input Component {'-->'}</h6>
       <Input value={''} handleChange={handleChange}/> */}
 
-      <h6>{'<--'} Container Component {'-->'}</h6>
-      <Container styles={{ border: '1px solid black', padding: '1rem'}} />
+      {/* <h6>{'<--'} Container Component {'-->'}</h6>
+      <Container styles={{ border: '1px solid black', padding: '1rem'}} /> */}
+
+      <h6>{'<--'} LoggedIn Component {'-->'}</h6>
+      <LoggedIn />
     </div>
   );
 }
