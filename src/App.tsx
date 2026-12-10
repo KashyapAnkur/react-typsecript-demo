@@ -9,6 +9,7 @@ import { Person } from './Components/Person';
 import { PersonList } from './Components/PersonList';
 import { LoggedIn } from './Components/state/LoggedIn';
 import { Status } from './Components/Status';
+import { User } from './Components/User';
 
 function App() {
   const personName = {
@@ -79,6 +80,9 @@ function App() {
 
       <h6>{'<--'} LoggedIn Component {'-->'}</h6>
       <LoggedIn />
+
+      <h6>{'<--'} User Component {'-->'}</h6>
+      <User />
     </div>
   );
 }
