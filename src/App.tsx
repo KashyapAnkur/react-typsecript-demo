@@ -7,38 +7,39 @@ import { Input } from './Components/Input';
 import { Oscar } from './Components/Oscar';
 import { Person } from './Components/Person';
 import { PersonList } from './Components/PersonList';
+import { Counter } from './Components/state/Counter';
 import { LoggedIn } from './Components/state/LoggedIn';
 import { Status } from './Components/Status';
 import { User } from './Components/User';
 
 function App() {
-  const personName = {
-    first: "Bruce",
-    last: "Wayne"
-  };
+  // const personName = {
+  //   first: "Bruce",
+  //   last: "Wayne"
+  // };
 
-  const personList = [
-    {
-      first: "Ankur",
-      last: "Kashyap"
-    },
-    {
-      first: "Anubhav",
-      last: "Kashyap"
-    },
-    {
-      first: "Anshul",
-      last: "Kashyap"
-    }
-  ];
+  // const personList = [
+  //   {
+  //     first: "Ankur",
+  //     last: "Kashyap"
+  //   },
+  //   {
+  //     first: "Anubhav",
+  //     last: "Kashyap"
+  //   },
+  //   {
+  //     first: "Anshul",
+  //     last: "Kashyap"
+  //   }
+  // ];
 
-  const handleClick = (event: React.MouseEvent<HTMLButtonElement>, id: number) => {
-    console.log("Button is clicked", event, id);
-  };
+  // const handleClick = (event: React.MouseEvent<HTMLButtonElement>, id: number) => {
+  //   console.log("Button is clicked", event, id);
+  // };
 
-  const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
-    console.log(event.target.value);
-  };
+  // const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  //   console.log(event.target.value);
+  // };
 
   return (
     <div className="App">
@@ -78,11 +79,18 @@ function App() {
       {/* <h6>{'<--'} Container Component {'-->'}</h6>
       <Container styles={{ border: '1px solid black', padding: '1rem'}} /> */}
 
-      <h6>{'<--'} LoggedIn Component {'-->'}</h6>
-      <LoggedIn />
+      {/* <h6>{'<--'} LoggedIn Component {'-->'}</h6> */}
+      {/* <LoggedIn /> */}
 
-      <h6>{'<--'} User Component {'-->'}</h6>
-      <User />
+      {/* <h6>{'<--'} User Component {'-->'}</h6>
+      <User /> */}
+
+{/* 
+      <h6>{'<--'} useReducer Component {'-->'}</h6>
+      <User /> */}
+
+      <h6>{'<--'} Counter Component {'-->'}</h6>
+      <Counter />
     </div>
   );
 }
