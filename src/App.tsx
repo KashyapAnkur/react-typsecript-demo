@@ -11,6 +11,9 @@ import { Counter } from './Components/state/Counter';
 import { LoggedIn } from './Components/state/LoggedIn';
 import { Status } from './Components/Status';
 import { User } from './Components/User';
+import { ThemeContextProvider } from './Components/Context/ThemeContext';
+import { Box } from './Components/Context/Box';
+import { UserContextProvider } from './Components/Context/UserContext';
 
 function App() {
   // const personName = {
@@ -89,7 +92,19 @@ function App() {
       <h6>{'<--'} useReducer Component {'-->'}</h6>
       <User /> */}
 
-      <h6>{'<--'} Counter Component {'-->'}</h6>
+      {/* <h6>{'<--'} Counter Component {'-->'}</h6>
+      <Counter /> */}
+{/* 
+      <h6>{'<--'} Context API Component {'-->'}</h6>
+      <ThemeContextProvider>
+        <Box />
+      </ThemeContextProvider>
+      <Counter /> */}
+
+      <h6>{'<--'} Context API Component {'-->'}</h6>
+      <UserContextProvider>
+        <User />
+      </UserContextProvider>
       <Counter />
     </div>
   );
