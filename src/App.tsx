@@ -14,6 +14,8 @@ import { User } from './Components/User';
 import { ThemeContextProvider } from './Components/Context/ThemeContext';
 import { Box } from './Components/Context/Box';
 import { UserContextProvider } from './Components/Context/UserContext';
+import { DomRef } from './Components/Ref/DomRef';
+import { MutableRef } from './Components/Ref/MutableRef';
 
 function App() {
   // const personName = {
@@ -101,11 +103,17 @@ function App() {
       </ThemeContextProvider>
       <Counter /> */}
 
-      <h6>{'<--'} Context API Component {'-->'}</h6>
-      <UserContextProvider>
+      {/* <h6>{'<--'} Context API Component {'-->'}</h6> */}
+      {/* <UserContextProvider>
         <User />
       </UserContextProvider>
-      <Counter />
+      <Counter /> */}
+
+      <h6>{'<--'} User Ref Component {'-->'}</h6>
+      <UserContextProvider>
+        <DomRef />
+        <MutableRef />
+      </UserContextProvider>
     </div>
   );
 }
