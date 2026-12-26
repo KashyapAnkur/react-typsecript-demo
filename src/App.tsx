@@ -7,7 +7,7 @@ import { Input } from './Components/Input';
 import { Oscar } from './Components/Oscar';
 import { Person } from './Components/Person';
 import { PersonList } from './Components/PersonList';
-import { Counter } from './Components/state/Counter';
+import { Counter } from './Components/Class/Counter';
 import { LoggedIn } from './Components/state/LoggedIn';
 import { Status } from './Components/Status';
 import { User } from './Components/User';
@@ -109,11 +109,14 @@ function App() {
       </UserContextProvider>
       <Counter /> */}
 
-      <h6>{'<--'} User Ref Component {'-->'}</h6>
+      {/* <h6>{'<--'} User Ref Component {'-->'}</h6>
       <UserContextProvider>
         <DomRef />
         <MutableRef />
-      </UserContextProvider>
+      </UserContextProvider> */}
+
+      <h6>{'<--'} Class Component {'-->'}</h6>
+      <Counter message="Hey there" />
     </div>
   );
 }
