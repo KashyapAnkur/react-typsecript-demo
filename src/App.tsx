@@ -16,6 +16,8 @@ import { Box } from './Components/Context/Box';
 import { UserContextProvider } from './Components/Context/UserContext';
 import { DomRef } from './Components/Ref/DomRef';
 import { MutableRef } from './Components/Ref/MutableRef';
+import { Private } from './Components/auth/Private';
+import { Profile } from './Components/auth/Profile';
 
 function App() {
   // const personName = {
@@ -114,9 +116,12 @@ function App() {
         <DomRef />
         <MutableRef />
       </UserContextProvider> */}
-
+{/* 
       <h6>{'<--'} Class Component {'-->'}</h6>
-      <Counter message="Hey there" />
+      <Counter message="Hey there" /> */}
+
+      <h6>{'<--'} Auth Component {'-->'}</h6>
+      <Private isLoggedIn={true} Component={Profile} />
     </div>
   );
 }
