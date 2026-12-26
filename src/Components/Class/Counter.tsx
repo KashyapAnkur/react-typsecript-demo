@@ -20,7 +20,7 @@ export class Counter extends Component<CounterProps, CounterState> {
     render() {
         return (
             <div>
-                <button onClick={this.handleClick}>Increment</button>
+                <button onClick={this.handleClick}>Increment</button><br />
                 {this.props.message} {this.state.count}
             </div>
         )
