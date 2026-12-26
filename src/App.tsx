@@ -109,11 +109,14 @@ function App() {
       </UserContextProvider>
       <Counter /> */}
 
-      <h6>{'<--'} User Ref Component {'-->'}</h6>
+      {/* <h6>{'<--'} User Ref Component {'-->'}</h6>
       <UserContextProvider>
         <DomRef />
         <MutableRef />
-      </UserContextProvider>
+      </UserContextProvider> */}
+
+      <h6>{'<--'} Class Component {'-->'}</h6>
+      <Counter />
     </div>
   );
 }
