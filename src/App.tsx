@@ -18,6 +18,7 @@ import { DomRef } from './Components/Ref/DomRef';
 import { MutableRef } from './Components/Ref/MutableRef';
 import { Private } from './Components/auth/Private';
 import { Profile } from './Components/auth/Profile';
+import { List } from './Components/Generics/List';
 
 function App() {
   // const personName = {
@@ -122,6 +123,17 @@ function App() {
 
       <h6>{'<--'} Auth Component {'-->'}</h6>
       <Private isLoggedIn={true} Component={Profile} />
+
+      <h6>{'<--'} Generic Props Component {'-->'}</h6>
+      <List
+        items={['Batman','Superman','Wonder Woman','Hulk']}
+        onClick={(item) => console.log(item)}
+      />
+
+      <List
+        items={[1,2,3,4,5,6,7,8]}
+        onClick={(item) => console.log(item)}
+      />
     </div>
   );
 }
